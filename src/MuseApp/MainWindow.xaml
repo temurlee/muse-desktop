@@ -1,0 +1,34 @@
+<Window x:Class="MuseApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title=""
+        Background="White"
+        WindowStartupLocation="Manual"
+        Width="1200"
+        Height="800"
+        MinWidth="640"
+        MinHeight="480">
+    <Grid>
+        <wv2:WebView2 x:Name="Web" />
+
+        <Border x:Name="Overlay" Background="White">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Muse"
+                           FontSize="32"
+                           FontWeight="SemiBold"
+                           HorizontalAlignment="Center" />
+                <ProgressBar x:Name="Progress"
+                             IsIndeterminate="True"
+                             Width="160"
+                             Height="3"
+                             Margin="0,18,0,0" />
+                <TextBlock x:Name="OverlayText"
+                           Text="正在加载…"
+                           Foreground="#6B7280"
+                           Margin="0,12,0,0"
+                           HorizontalAlignment="Center" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
